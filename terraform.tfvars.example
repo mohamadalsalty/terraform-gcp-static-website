@@ -1,0 +1,28 @@
+# Required variables
+project_id  = "your-gcp-project-id"
+bucket_name = "your-unique-bucket-name"
+
+# Optional variables (uncomment to override defaults)
+# region          = "us-central1"
+# bucket_location = "US"
+
+# CDN cache settings (in seconds)
+# cdn_default_ttl = 3600
+# cdn_max_ttl     = 86400
+# cdn_client_ttl  = 3600
+
+# SSL / HTTPS (disabled by default)
+# enable_ssl           = false
+# domain               = "example.com"
+# enable_http_redirect = false
+
+# Cloud Armor WAF (disabled by default)
+# enable_cloud_armor = false
+
+# Cloud Monitoring (disabled by default)
+# enable_monitoring             = false
+# monitoring_notification_email = "ops@example.com"
+
+# Cloud Logging (disabled by default)
+# enable_logging     = false
+# logging_sample_rate = 1.0
